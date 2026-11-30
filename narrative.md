@@ -12,9 +12,9 @@ AITWIRE gives your business an AI agent to coordinate its marketing and advertis
 - **Earned** — what other sites say about you: business profiles, directories and coverage. AITWIRE’s team sends correction requests; each of those sites decides what it changes.
 - **Paid** — advertising, starting with ChatGPT ads where OpenAI allows them, in your own OpenAI Ads account: each campaign is created paused and started only after a named person approves it, within the spending limit you set. Ads are labelled; buying an ad does not change what ChatGPT says in its answers; OpenAI reviews each ad and the page it links to. Offers for managed clients are set up and tracked by AITWIRE’s team by hand.
 
-## How to run it
+## Two ways to use it
 
-Start with AITWIRE Managed, where AITWIRE’s team sets up and supervises your agent, checks every finding before it reaches you, collects the approvals and carries out the approved work. Agencies run AITWIRE for their clients through AITWIRE for Agencies, our partner programme. AITWIRE Enterprise is for needs larger or more custom than Pro, scoped and priced with you. Managing your own agent isn’t open yet.
+AITWIRE can be used two ways: self-serve, where a business runs its own AITWIRE AI Agent on the Standard or Pro plan, or managed, where AITWIRE's team sets up and supervises the agent on AITWIRE Managed. AITWIRE's self-serve Standard and Pro plans are in early access: a business signs up at aitwire.com, AITWIRE reviews each sign-up, and AITWIRE contacts the business to set up its AI Agent. AITWIRE Enterprise is for needs larger or more custom than Pro and can be self-serve or managed; today AITWIRE's team runs it, and self-serve Enterprise is not open yet. AITWIRE Managed and AITWIRE Enterprise start with a conversation at aitwire.com/contact. Agencies run AITWIRE for their clients through AITWIRE for Agencies, our partner programme.
 
 ## Who it is for
 
