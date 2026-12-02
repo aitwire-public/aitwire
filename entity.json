@@ -64,10 +64,10 @@
       "aitwire.com"
     ]
   },
-  "issued_at": 1796016068,
+  "issued_at": 1796188833,
   "validity_window": {
-    "not_before": 1796016068,
-    "not_after": 1796102468
+    "not_before": 1796188833,
+    "not_after": 1796275233
   },
   "endpoints": {
     "authority": "https://api.aitwire.com/.well-known/entity.json?tenant=aitwire",
@@ -86,7 +86,7 @@
       "meta": {
         "auto_created": true
       },
-      "updated_at": 1795932015,
+      "updated_at": 1796104824,
       "revoked_at": null
     }
   ],
@@ -585,9 +585,9 @@
   },
   "version_metadata": {
     "schema_version": "aitwire.versioning.v1",
-    "version_counter": 1795932015,
+    "version_counter": 1796104824,
     "version_vector": {
-      "aitwire": 1795932015
+      "aitwire": 1796104824
     },
     "conflict_resolution": {
       "policy_scope": "platform_default",
@@ -608,8 +608,8 @@
     "category_count": 0,
     "newest_signal_at": "2026-08-30T10:12:59.000Z",
     "oldest_signal_at": "2026-08-26T00:20:01.000Z",
-    "last_coverage_measurement": "2026-11-24 17:03:11",
-    "last_coverage_pct": 50,
+    "last_coverage_measurement": "2026-12-02 01:04:25",
+    "last_coverage_pct": 37.5,
     "last_coverage_facts_total": 8,
     "last_coverage_facts_covered": 1
   },
@@ -631,15 +631,15 @@
   ],
   "integrity": {
     "algorithm": "sha256",
-    "content_hash": "95728014992116a0787794fc26b0416ee93b0a4a96e81f3a957738caffb33fa0",
+    "content_hash": "92259be52c8f438d868fbbb371e66e25d48c289e9655b94881bbde68e253ba30",
     "policy_hash": "625c190433af07aadf16c99b4a6f8131f73d653961e27d771a571312624b1f56",
-    "combined_etag": "f0d8a81d2b58fc82786413fec2aefdcb58b27000ffc866d4bca154425549a786",
-    "signed_at": 1796016068,
+    "combined_etag": "74b647b3411aed7a25b01d1539899a0432d29ac15b691a9d689fe32ce7ad8d8f",
+    "signed_at": 1796188833,
     "signature": {
       "key_id": "key_aitwire_1788145293",
       "algorithm": "HMAC-SHA256",
-      "detached_signature": "0b3907867e6ab576cc09b4d4fc831f4bcb0b2f2341a52e9e22a4096a9794592d",
-      "signed_at": 1796016069,
+      "detached_signature": "3f35810b0b502a8122667701314d94f5f3bfa3f2b5ccf00fd2371626394f7c2b",
+      "signed_at": 1796188833,
       "valid_from": 1788145293,
       "valid_until": null,
       "required_artifacts": [
