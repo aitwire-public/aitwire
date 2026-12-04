@@ -1,6 +1,6 @@
 # AITWIRE
 
-> AITWIRE is an Agentic AI Marketing and Advertising Platform that helps businesses win valuable customers and clients. AITWIRE coordinates owned, earned and paid marketing — from how AI assistants describe and recommend a business, and the approved content behind those answers, to advertising and offers.
+> AITWIRE is an Agentic AI Marketing and Advertising Platform that helps businesses win customers and clients. AITWIRE coordinates owned, earned and paid marketing — from how AI assistants describe and recommend a business, and the approved content behind those answers, to advertising and offers.
 
 This repository is the **AITWIRE authority companion** for [AITWIRE](https://aitwire.com).
 It contains machine-readable authority artifacts mirrored from
