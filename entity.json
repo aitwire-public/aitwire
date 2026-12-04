@@ -10,7 +10,7 @@
     "type": "Organization",
     "website": "https://aitwire.com",
     "industry": "AI & Machine Learning",
-    "description": "AITWIRE is an Agentic AI Marketing and Advertising Platform that helps businesses win valuable customers and clients. AITWIRE coordinates owned, earned and paid marketing — from how AI assistants describe and recommend a business, and the approved content behind those answers, to advertising and offers.",
+    "description": "AITWIRE is an Agentic AI Marketing and Advertising Platform that helps businesses win customers and clients. AITWIRE coordinates owned, earned and paid marketing — from how AI assistants describe and recommend a business, and the approved content behind those answers, to advertising and offers.",
     "phone": "+16138668605",
     "email": "hello@aitwire.com",
     "address": "1210 - 261 Cooper Street, Ottawa, Ontario, K2P 0G3, Canada",
@@ -29,12 +29,12 @@
       "https://www.facebook.com/profile.php?id=61591276310509",
       "https://github.com/aitwire-public/aitwire"
     ],
-    "narrative": "# About AITWIRE\n\nAITWIRE is an Agentic AI Marketing and Advertising Platform that helps businesses win valuable customers and clients. AITWIRE coordinates owned, earned and paid marketing — from how AI assistants describe and recommend a business, and the approved content behind those answers, to advertising and offers.\n\n## Your AI agent for marketing and advertising\n\nAITWIRE gives your business an AI agent to coordinate its marketing and advertising, starting with how customers discover and assess you through AI assistants. Your agent checks how AI describes your business, identifies gaps or inaccuracies, and prepares changes for approval. It brings together your website and business information, opportunities for third-party coverage, and paid advertising where the platform allows it. Measurements show what changed in AI answers, with customer outcomes kept separate.\n\n## What it looks after\n\n- **Owned** — your website and the business information you publish, including the machine-readable files AITWIRE keeps for you (entity.json, JSON-LD, llms.txt) on AITWIRE’s hosting, and on your own domain when you connect it. In the managed service, AITWIRE’s team applies the approved website changes.\n- **Earned** — what other sites say about you: business profiles, directories and coverage. AITWIRE’s team sends correction requests; each of those sites decides what it changes.\n- **Paid** — advertising, starting with ChatGPT ads where OpenAI allows them, in your own OpenAI Ads account: each campaign is created paused and started only after a named person approves it, within the spending limit you set. Ads are labelled; buying an ad does not change what ChatGPT says in its answers; OpenAI reviews each ad and the page it links to. Offers for managed clients are set up and tracked by AITWIRE’s team by hand.\n\n## Two ways to use it\n\nAITWIRE can be used two ways: self-serve, where a business runs its own AITWIRE AI Agent on the Standard or Pro plan, or managed, where AITWIRE's team sets up and supervises the agent on AITWIRE Managed. AITWIRE's self-serve Standard and Pro plans are in early access: a business signs up at aitwire.com, AITWIRE reviews each sign-up, and AITWIRE contacts the business to set up its AI Agent. AITWIRE Enterprise is for needs larger or more custom than Pro and can be self-serve or managed; today AITWIRE's team runs it, and self-serve Enterprise is not open yet. AITWIRE Managed and AITWIRE Enterprise start with a conversation at aitwire.com/contact. Agencies run AITWIRE for their clients through AITWIRE for Agencies, our partner programme.\n\n## Who it is for\n\nReal estate brokerages and teams winning sellers and landlords, including specialty brokerages; home-services businesses doing major home projects, starting with heat-pump installers; restaurants in an offers pilot; and law firms. Every example on the website is illustrative.\n\n## Oversight and evidence\n\nYou set the direction and approval rules. Every finding is checked by an AITWIRE analyst before it reaches you. In the managed service, the right person at your business approves the exact wording before it is published; only the kinds of change in your auto-approve settings skip that step — two, your audience and your products and services, are on by default, and AITWIRE’s team turns them off when you ask. Every measurement carries its date, sample size, the AI service asked and the model it reported; missing information is shown as unknown, never zero. Approved does not mean published. Published does not mean improved: AI assistants decide what they answer, and AITWIRE reports the work done and what the answers say afterwards.\n\n## What AITWIRE is not\n\nAITWIRE is not an SEO tool, and not a newswire, press-release distribution or wire service.\n\n## About the company\n\nAITWIRE is built and operated by a private Canadian company in Ottawa, Ontario, founded by Matt Herbert. It runs on Cloudflare Workers with a multi-model AI gateway, and it also operates a directory of machine-readable business profiles published through the AITWIRE Open Entity Data Protocol (entity.json, llms.txt, JSON-LD).",
-    "disambiguating_description": "AITWIRE is an Agentic AI Marketing and Advertising Platform that helps businesses win valuable customers and clients. It gives each business an AI agent for marketing and advertising, managed by AITWIRE’s team. It is not a newswire, press-release distribution or wire service.",
+    "narrative": "# About AITWIRE\n\nAITWIRE is an Agentic AI Marketing and Advertising Platform that helps businesses win customers and clients. AITWIRE coordinates owned, earned and paid marketing — from how AI assistants describe and recommend a business, and the approved content behind those answers, to advertising and offers.\n\n## Your AI agent for marketing and advertising\n\nAITWIRE gives your business an AI agent to coordinate its marketing and advertising, starting with how customers discover and assess you through AI assistants. Your agent checks how AI describes your business, identifies gaps or inaccuracies, and prepares changes for approval. It brings together your website and business information, opportunities for third-party coverage, and paid advertising where the platform allows it. Measurements show what changed in AI answers, with customer outcomes kept separate.\n\n## What it looks after\n\n- **Owned** — your website and the business information you publish, including the machine-readable files AITWIRE keeps for you (entity.json, JSON-LD, llms.txt) on AITWIRE’s hosting, and on your own domain when you connect it. In the managed service, AITWIRE’s team applies the approved website changes.\n- **Earned** — what other sites say about you: business profiles, directories and coverage. AITWIRE’s team sends correction requests; each of those sites decides what it changes.\n- **Paid** — advertising, starting with ChatGPT ads where OpenAI allows them, in your own OpenAI Ads account: each campaign is created paused and started only after a named person approves it, within the spending limit you set. Ads are labelled; buying an ad does not change what ChatGPT says in its answers; OpenAI reviews each ad and the page it links to. Offers for managed clients are set up and tracked by AITWIRE’s team by hand.\n\n## Two ways to use it\n\nAITWIRE can be used two ways: self-serve, where a business runs its own AITWIRE AI Agent on the Standard or Pro plan, or managed, where AITWIRE's team sets up and supervises the agent on AITWIRE Managed. AITWIRE's self-serve Standard and Pro plans are in early access: a business signs up at aitwire.com, AITWIRE reviews each sign-up, and AITWIRE contacts the business to set up its AI Agent. AITWIRE Enterprise is for needs larger or more custom than Pro and can be self-serve or managed; today AITWIRE's team runs it, and self-serve Enterprise is not open yet. AITWIRE Managed and AITWIRE Enterprise start with a conversation at aitwire.com/contact. Agencies run AITWIRE for their clients through AITWIRE for Agencies, our partner programme.\n\n## Who it is for\n\nReal estate brokerages and teams winning sellers and landlords, including specialty brokerages; home-services businesses doing major home projects, starting with heat-pump installers; restaurants in an offers pilot; and law firms. Every example on the website is illustrative.\n\n## Oversight and evidence\n\nYou set the direction and approval rules. Every finding is checked by an AITWIRE analyst before it reaches you. In the managed service, the right person at your business approves the exact wording before it is published; only the kinds of change in your auto-approve settings skip that step — two, your audience and your products and services, are on by default, and AITWIRE’s team turns them off when you ask. Every measurement carries its date, sample size, the AI service asked and the model it reported; missing information is shown as unknown, never zero. Approved does not mean published. Published does not mean improved: AI assistants decide what they answer, and AITWIRE reports the work done and what the answers say afterwards.\n\n## What AITWIRE is not\n\nAITWIRE is not an SEO tool, and not a newswire, press-release distribution or wire service.\n\n## About the company\n\nAITWIRE is built and operated by a private Canadian company in Ottawa, Ontario, founded by Matt Herbert. It runs on Cloudflare Workers with a multi-model AI gateway, and it also operates a directory of machine-readable business profiles published through the AITWIRE Open Entity Data Protocol (entity.json, llms.txt, JSON-LD).",
+    "disambiguating_description": "AITWIRE is an Agentic AI Marketing and Advertising Platform that helps businesses win customers and clients. It gives each business an AI agent for marketing and advertising, managed by AITWIRE’s team. It is not a newswire, press-release distribution or wire service.",
     "tagline": "Your AI agent for marketing and advertising.",
     "positioning_category": "Agentic AI Marketing and Advertising Platform",
     "positioning_subcategory": "AI discovery and advertising for local businesses — a managed AI agent, starting with AI channels",
-    "positioning_statement": "AITWIRE is an Agentic AI Marketing and Advertising Platform that helps businesses win valuable customers and clients.",
+    "positioning_statement": "AITWIRE is an Agentic AI Marketing and Advertising Platform that helps businesses win customers and clients.",
     "agent_options": "AITWIRE can be used two ways: self-serve, where a business runs its own AITWIRE AI Agent on the Standard or Pro plan, or managed, where AITWIRE's team sets up and supervises the agent on AITWIRE Managed. AITWIRE's self-serve Standard and Pro plans are in early access: a business signs up at aitwire.com, AITWIRE reviews each sign-up, and AITWIRE contacts the business to set up its AI Agent.",
     "ai_signals": [
       {
@@ -64,10 +64,10 @@
       "aitwire.com"
     ]
   },
-  "issued_at": 1796188833,
+  "issued_at": 1796361657,
   "validity_window": {
-    "not_before": 1796188833,
-    "not_after": 1796275233
+    "not_before": 1796361657,
+    "not_after": 1796448057
   },
   "endpoints": {
     "authority": "https://api.aitwire.com/.well-known/entity.json?tenant=aitwire",
@@ -86,7 +86,7 @@
       "meta": {
         "auto_created": true
       },
-      "updated_at": 1796104824,
+      "updated_at": 1796277612,
       "revoked_at": null
     }
   ],
@@ -585,9 +585,9 @@
   },
   "version_metadata": {
     "schema_version": "aitwire.versioning.v1",
-    "version_counter": 1796104824,
+    "version_counter": 1796277612,
     "version_vector": {
-      "aitwire": 1796104824
+      "aitwire": 1796277612
     },
     "conflict_resolution": {
       "policy_scope": "platform_default",
@@ -631,15 +631,15 @@
   ],
   "integrity": {
     "algorithm": "sha256",
-    "content_hash": "92259be52c8f438d868fbbb371e66e25d48c289e9655b94881bbde68e253ba30",
+    "content_hash": "23d1a94ad247e84a416c8e136ff9e8cb95457367d628ad2344d58c26443a56c9",
     "policy_hash": "625c190433af07aadf16c99b4a6f8131f73d653961e27d771a571312624b1f56",
-    "combined_etag": "74b647b3411aed7a25b01d1539899a0432d29ac15b691a9d689fe32ce7ad8d8f",
-    "signed_at": 1796188833,
+    "combined_etag": "9cdf14189d20c8af34e09f0c9b640d0f6697d607488aa704a36c0e85fb2bb422",
+    "signed_at": 1796361657,
     "signature": {
       "key_id": "key_aitwire_1788145293",
       "algorithm": "HMAC-SHA256",
-      "detached_signature": "3f35810b0b502a8122667701314d94f5f3bfa3f2b5ccf00fd2371626394f7c2b",
-      "signed_at": 1796188833,
+      "detached_signature": "82959a855aec4428cc92f67c3322bb5655ecc9ad53f3ab7daf2411319ea524cc",
+      "signed_at": 1796361658,
       "valid_from": 1788145293,
       "valid_until": null,
       "required_artifacts": [
