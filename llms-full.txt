@@ -1,6 +1,6 @@
 # AITWIRE
 
-> AITWIRE is an Agentic AI Marketing and Advertising Platform that helps businesses win valuable customers and clients. AITWIRE coordinates owned, earned and paid marketing — from how AI assistants describe and recommend a business, and the approved content behind those answers, to advertising and offers.
+> AITWIRE is an Agentic AI Marketing and Advertising Platform that helps businesses win customers and clients. AITWIRE coordinates owned, earned and paid marketing — from how AI assistants describe and recommend a business, and the approved content behind those answers, to advertising and offers.
 
 > This business (B2B) at premium pricing.
 
@@ -12,7 +12,7 @@
 ## Brand Narrative
 # About AITWIRE
 
-AITWIRE is an Agentic AI Marketing and Advertising Platform that helps businesses win valuable customers and clients. AITWIRE coordinates owned, earned and paid marketing — from how AI assistants describe and recommend a business, and the approved content behind those answers, to advertising and offers.
+AITWIRE is an Agentic AI Marketing and Advertising Platform that helps businesses win customers and clients. AITWIRE coordinates owned, earned and paid marketing — from how AI assistants describe and recommend a business, and the approved content behind those answers, to advertising and offers.
 
 ## Your AI agent for marketing and advertising
 
@@ -48,8 +48,28 @@ AITWIRE is built and operated by a private Canadian company in Ottawa, Ontario, 
 AITWIRE can be used two ways: self-serve, where a business runs its own AITWIRE AI Agent on the Standard or Pro plan, or managed, where AITWIRE's team sets up and supervises the agent on AITWIRE Managed. AITWIRE's self-serve Standard and Pro plans are in early access: a business signs up at aitwire.com, AITWIRE reviews each sign-up, and AITWIRE contacts the business to set up its AI Agent.
 
 ## Key Facts
-- custom: AITWIRE is an Agentic AI Marketing and Advertising Platform that helps businesses win valuable customers and clients. The AITWIRE AI Agent finds where a business is missing customers in AI answers and search, and creates or recommends owned, earned and paid campaigns, optimized for its goals, with its approval.
-- attribute: The AITWIRE AI Agent finds where a business is missing customers in AI answers and search, and creates or recommends owned, earned and paid campaigns, optimized for its goals, with its approval.
+- attribute: In AITWIRE's Discover step, the AITWIRE AI Agent discovers opportunities to win more customers and clients: facts to correct, content to publish, and ads or offers to try.
+- attribute: AITWIRE's office address is 1210 - 261 Cooper Street, Ottawa, Ontario, K2P 0G3, Canada.
+- attribute: AITWIRE's website, its app and its API all run on Cloudflare's network, and every visit to them passes through it. The security measures that run today are listed at aitwire.com/security.
+- attribute: A business can check ChatGPT itself, but one manual check is a single sample from a personalized, non-deterministic system. AITWIRE runs the same prompts across AI systems, phrasings and cycles, scores every answer against the business's approved facts and tracks the trend with confidence intervals.
+- attribute: AITWIRE publishes an Enterprise Data Processing Addendum at aitwire.com/dpa. It is intended to support compliance with Canada's PIPEDA, applicable provincial privacy law and, where they apply to the customer's operations, the GDPR and other international privacy frameworks. For GDPR-regulated transfers it names Standard Contractual Clauses approved by the European Commission, if applicable.
+- attribute: AITWIRE Enterprise, formerly called AITWIRE Custom, is for needs larger or more custom than Pro, such as more people, websites, brands or markets. It has no published price: it is scoped and priced with each business, and its terms are shared in a conversation at aitwire.com/contact.
+- attribute: AITWIRE answers common questions on its FAQ page at aitwire.com/faq. Customers who need help with their account write to support@aitwire.com.
+- attribute: AITWIRE's privacy policy is at aitwire.com/privacy, and privacy questions go to privacy@aitwire.com. The policy is intended to comply with Canada's PIPEDA and applicable provincial privacy law. Where other privacy laws apply, such as the GDPR, AITWIRE handles personal information as those laws require, to the extent applicable.
+- attribute: AITWIRE is patent pending: it has US patent applications on file.
+- attribute: AITWIRE does not sell personal information, as that term is commonly understood in consumer privacy laws. AITWIRE is based in Ontario, Canada, and its service providers, including Cloudflare's global edge network, may process personal information in other countries. Its safeguards include encryption in transit, access controls, authentication requirements, logging and incident response procedures.
+- attribute: In AITWIRE, drift is the gap between a business's approved facts and what is being repeated across AI-visible sources. It happens when pages go stale, listings fall out of sync, third-party data ages or AI systems train on outdated content. AITWIRE detects drift, scores its severity and helps the business publish corrections to close the gap.
+- attribute: No technical knowledge is needed to use AITWIRE: its dashboard walks the business through each step (scan, review, publish, monitor).
+- attribute: AITWIRE for Agencies is the partner offer: an agency operates AITWIRE agents for its clients. Each client has its own agent, its own approved facts, its own checks and its own reports, client accounts stay separate, and the agency gets a portfolio view across clients. Clients keep their own approvals, and partner terms are agreed with AITWIRE.
+- attribute: AITWIRE's official social profiles include X at x.com/AITWIREHQ and LinkedIn at linkedin.com/company/121034681.
+- attribute: AITWIRE's support address for its customers is support@aitwire.com.
+- attribute: Payments to AITWIRE go through Stripe's checkout: the card number is entered with Stripe and never reaches AITWIRE, and AITWIRE does not store full payment card numbers.
+- attribute: AITWIRE's sales enquiries, for AITWIRE Managed, AITWIRE Enterprise and AITWIRE for Agencies, go to sales@aitwire.com. General questions, partnerships and press go to hello@aitwire.com.
+- attribute: AITWIRE's fees are non-refundable except as required by law or as expressly stated otherwise. A customer who prepaid for a term and ends the agreement because they do not accept a material change to the terms receives a pro-rata refund of the unused part of that term.
+- attribute: AITWIRE's terms of service are at aitwire.com/terms.
+- attribute: AITWIRE keeps a customer's data during the subscription and for 30 days after it ends, so it can be exported, after which it may be deleted. Monitoring results and analytics are kept for the plan's data retention period.
+- custom: AITWIRE is an Agentic AI Marketing and Advertising Platform that helps businesses win customers and clients. The AITWIRE AI Agent finds opportunities for a business to win more customers and clients in AI answers and search, and creates or recommends content, reputation and advertising campaigns, optimized for its goals, with its approval.
+- attribute: The AITWIRE AI Agent finds opportunities for a business to win more customers and clients in AI answers and search, and creates or recommends content, reputation and advertising campaigns, optimized for its goals, with its approval.
 - attribute: AITWIRE runs ads on ChatGPT first, and can also run them on Google, Microsoft and Meta.
 - attribute: AITWIRE is based in Ottawa, Ontario, Canada, and prices its plans in five currencies: CAD, USD, GBP, AUD and NZD.
 - attribute: AITWIRE gives each business its own AI agent for marketing and advertising.
