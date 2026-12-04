@@ -1,6 +1,6 @@
 # About AITWIRE
 
-AITWIRE is an Agentic AI Marketing and Advertising Platform that helps businesses win valuable customers and clients. AITWIRE coordinates owned, earned and paid marketing — from how AI assistants describe and recommend a business, and the approved content behind those answers, to advertising and offers.
+AITWIRE is an Agentic AI Marketing and Advertising Platform that helps businesses win customers and clients. AITWIRE coordinates owned, earned and paid marketing — from how AI assistants describe and recommend a business, and the approved content behind those answers, to advertising and offers.
 
 ## Your AI agent for marketing and advertising
 
