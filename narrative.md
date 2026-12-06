@@ -26,7 +26,7 @@ You set the direction and approval rules. Every finding is checked by an AITWIRE
 
 ## What AITWIRE is not
 
-AITWIRE is not an SEO tool, and not a newswire, press-release distribution or wire service.
+AITWIRE does AI Optimization and the parts of SEO that shape how search engines and AI assistants read your business: structured data, indexing, crawl health, and the pages and facts it recommends you publish. It isn't a classic SEO suite: no keyword research, rank tracking or link building. AITWIRE is not a newswire, press-release distribution or wire service.
 
 ## About the company
 
