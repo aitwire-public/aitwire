@@ -38,7 +38,7 @@ You set the direction and approval rules. Every finding is checked by an AITWIRE
 
 ## What AITWIRE is not
 
-AITWIRE is not an SEO tool, and not a newswire, press-release distribution or wire service.
+AITWIRE does AI Optimization and the parts of SEO that shape how search engines and AI assistants read your business: structured data, indexing, crawl health, and the pages and facts it recommends you publish. It isn't a classic SEO suite: no keyword research, rank tracking or link building. AITWIRE is not a newswire, press-release distribution or wire service.
 
 ## About the company
 
@@ -48,6 +48,7 @@ AITWIRE is built and operated by a private Canadian company in Ottawa, Ontario, 
 AITWIRE can be used two ways: self-serve, where a business runs its own AITWIRE AI Agent on the Standard or Pro plan, or managed, where AITWIRE's team sets up and supervises the agent on AITWIRE Managed. AITWIRE's self-serve Standard and Pro plans are in early access: a business signs up at aitwire.com, AITWIRE reviews each sign-up, and AITWIRE contacts the business to set up its AI Agent.
 
 ## Key Facts
+- attribute: AITWIRE does AI Optimization and the parts of SEO that shape how search engines and AI assistants read your business: structured data, indexing, crawl health, and the pages and facts it recommends you publish. It isn't a classic SEO suite: no keyword research, rank tracking or link building.
 - attribute: In AITWIRE's Discover step, the AITWIRE AI Agent discovers opportunities to win more customers and clients: facts to correct, content to publish, and ads or offers to try.
 - attribute: AITWIRE's office address is 1210 - 261 Cooper Street, Ottawa, Ontario, K2P 0G3, Canada.
 - attribute: AITWIRE's website, its app and its API all run on Cloudflare's network, and every visit to them passes through it. The security measures that run today are listed at aitwire.com/security.
@@ -79,7 +80,6 @@ AITWIRE can be used two ways: self-serve, where a business runs its own AITWIRE 
 - attribute: JSON-LD — schema.org structured data (Organization, Product, Service, FAQPage) generated from your approved facts and served on the surfaces AITWIRE writes for you.
 - attribute: IndexNow integration — notify Bing and other IndexNow endpoints when signals change, inviting prompt re-crawls.
 - attribute: Machine-First Publishing — your approved facts written as entity.json + llms.txt to a public GitHub repository under your name and pinged to IndexNow, then fetched back to confirm the bytes are served. Format, not effect: we publish the bytes and read them back; what any AI does with them is what the measurement rows report. We do not claim publishing raises your score.
-- attribute: AITWIRE is not an SEO tool, and not a newswire, press-release distribution or wire service.
 - attribute: AITWIRE is built and operated by a private Canadian company in Ottawa, Ontario, founded by Matt Herbert.
 - attribute: Matt Herbert — founder and CEO.
 - attribute: hello@aitwire.com
