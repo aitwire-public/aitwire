@@ -38,16 +38,22 @@
     "agent_options": "AITWIRE can be used two ways: self-serve, where a business runs its own AITWIRE AI Agent on the Standard or Pro plan, or managed, where AITWIRE's team sets up and supervises the agent on AITWIRE Managed. AITWIRE's self-serve Standard and Pro plans are in early access: a business signs up at aitwire.com, AITWIRE reviews each sign-up, and AITWIRE contacts the business to set up its AI Agent.",
     "ai_signals": [
       {
+        "question": "Do I have to approve the work my agent does?",
+        "answer": "Yes. You, or the approver you name, approve each piece of work, except the kinds of change your auto-approve settings cover. Spending money needs its own separate permission. Each piece moves from proposed to approved to published. When AITWIRE's team manages your agent, the team carries out what you approve.",
+        "category": "brand",
+        "updated_at": "2026-12-12T02:42:12.000Z"
+      },
+      {
+        "question": "Which AI systems does AITWIRE monitor?",
+        "answer": "AITWIRE checks these AI assistants directly with controlled questions: ChatGPT Search, ChatGPT, Claude, Gemini, Perplexity, Grok, Mistral, Muse Spark (Meta), Google AI Overviews, Google AI Mode and Copilot Search. Results come with a per-system breakdown, so you can see exactly which systems answer accurately and which do not.",
+        "category": "features",
+        "updated_at": "2026-12-10T22:13:34.000Z"
+      },
+      {
         "question": "What industries does AITWIRE serve?",
         "answer": "AITWIRE serves customers across a broad range of industries, including SaaS and e-commerce, digital marketing and consultancy, professional services such as legal, consulting, healthcare, and finance, and enterprise brands. Its vendor-neutral measurement approach makes it applicable to any organization that wants to understand and improve how AI systems answer questions about them, from solopreneurs to large enterprises.",
         "category": "brand",
         "updated_at": "2026-08-30T10:12:59.000Z"
-      },
-      {
-        "question": "Which AI systems does AITWIRE monitor?",
-        "answer": "AITWIRE probes 8 AI systems directly with controlled questions — ChatGPT (OpenAI), ChatGPT Search, Claude (Anthropic), Gemini (Google), Perplexity, Grok (xAI), Mistral, and Llama (Meta). Google AI Overviews is not measured: AITWIRE captured the overview off the live results page until that capture was retired on 25 September 2026. Results come with a per-system breakdown, so you can see exactly which systems answer accurately and which do not.",
-        "category": "features",
-        "updated_at": "2026-08-29T01:06:19.000Z"
       },
       {
         "question": "How does AITWIRE address wrong AI answers about my business?",
@@ -64,10 +70,10 @@
       "aitwire.com"
     ]
   },
-  "issued_at": 1796880035,
+  "issued_at": 1797052922,
   "validity_window": {
-    "not_before": 1796880035,
-    "not_after": 1796966435
+    "not_before": 1797052922,
+    "not_after": 1797139322
   },
   "endpoints": {
     "authority": "https://api.aitwire.com/.well-known/entity.json?tenant=aitwire",
@@ -86,7 +92,7 @@
       "meta": {
         "auto_created": true
       },
-      "updated_at": 1796796020,
+      "updated_at": 1796968814,
       "revoked_at": null
     }
   ],
@@ -585,9 +591,9 @@
   },
   "version_metadata": {
     "schema_version": "aitwire.versioning.v1",
-    "version_counter": 1796796020,
+    "version_counter": 1796968814,
     "version_vector": {
-      "aitwire": 1796796020
+      "aitwire": 1796968814
     },
     "conflict_resolution": {
       "policy_scope": "platform_default",
@@ -602,11 +608,11 @@
   },
   "signal_freshness": {
     "schema_version": "aitwire.signal_freshness.v1",
-    "signal_count": 3,
+    "signal_count": 4,
     "product_count": 0,
     "comparison_count": 0,
     "category_count": 0,
-    "newest_signal_at": "2026-08-30T10:12:59.000Z",
+    "newest_signal_at": "2026-12-12T02:42:12.000Z",
     "oldest_signal_at": "2026-08-26T00:20:01.000Z",
     "last_coverage_measurement": "2026-12-08 18:05:31",
     "last_coverage_pct": 50,
@@ -631,15 +637,15 @@
   ],
   "integrity": {
     "algorithm": "sha256",
-    "content_hash": "18c401e1dfe81e81fef680813dbb8c3fb96944cd06ef6f3f0ad31c8a733fd841",
+    "content_hash": "711eaf60af27e57f239fadc5c2273c9b85a7f783c67c88a6a0934d67f8c306d9",
     "policy_hash": "625c190433af07aadf16c99b4a6f8131f73d653961e27d771a571312624b1f56",
-    "combined_etag": "c9649f238fda7f3bb5765ebefbc530da9d88059fe086d1e12c70b353fbeb7d50",
-    "signed_at": 1796880035,
+    "combined_etag": "62cada17b6356ed4e59364c76cf4dc983671e8ec16531a81857e78ce2d0b0127",
+    "signed_at": 1797052922,
     "signature": {
       "key_id": "key_aitwire_1788145293",
       "algorithm": "HMAC-SHA256",
-      "detached_signature": "3f6f2c67cbea0b14c3f958c6e6d688564c4602ec420b74d26f244ab4a496a9b9",
-      "signed_at": 1796880035,
+      "detached_signature": "549cb5717593382432faeddf98291a80934123e20c26e59123e07a73261855e5",
+      "signed_at": 1797052926,
       "valid_from": 1788145293,
       "valid_until": null,
       "required_artifacts": [
