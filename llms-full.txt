@@ -92,8 +92,8 @@ AITWIRE can be used two ways: self-serve, where a business runs its own AITWIRE 
 - attribute: Ottawa, Ontario, Canada
 - attribute: AI Attribution — track which AI systems drive traffic and conversions to your site.
 - attribute: https://aitwire.com
+- identity: the AI assistants AITWIRE checks directly with controlled prompts: ChatGPT Search, ChatGPT, Claude, Gemini, Perplexity, Grok, Mistral, Muse Spark (Meta), Google AI Overviews, Google AI Mode and Copilot Search
 - identity: Discover. Create. Optimize.
-- identity: Up to eight AI assistants, each asked directly with controlled questions: ChatGPT, ChatGPT Search, Claude, Gemini, Perplexity, Grok, Mistral and Llama (Meta).
 - identity: entity.json, JSON-LD, /llms.txt and /llms-full.txt, /.well-known/ai.txt, FAQPage, sitemap-surfaced feeds, IndexNow ping
 - identity: In each AI answer, AITWIRE measures accuracy against the business's approved facts (overall and for its products and services, prices, people, places and promotions), how many of those facts are covered, whether the business is named, whether it is recommended, only mentioned, left out or discouraged, the tone, how detailed the answer is, which sources it cites and whether they support it (including links that don't work), confusion with similarly named businesses, and statements the business has marked as false. It also compares the business with the competitors it tracks and follows how answers change over time.
 - identity: Dimension scores are reported with sample sizes and 95% confidence intervals
@@ -121,7 +121,10 @@ AITWIRE can be used two ways: self-serve, where a business runs its own AITWIRE 
 A: AITWIRE recommends corrections and publishes your confirmed facts to the machine-readable authority surfaces it manages. Measured gaps become prioritized recommendations backed by data briefs, and your confirmed facts are published as machine-readable authority surfaces it manages: entity.json, JSON-LD, llms.txt, FAQPage schema, and structured feeds. AITWIRE does not write your prose — every AI-proposed correction is suggest-and-confirm, so nothing goes live without your approval.
 
 **Q: Which AI systems does AITWIRE monitor?**
-A: AITWIRE probes 8 AI systems directly with controlled questions — ChatGPT (OpenAI), ChatGPT Search, Claude (Anthropic), Gemini (Google), Perplexity, Grok (xAI), Mistral, and Llama (Meta). Google AI Overviews is not measured: AITWIRE captured the overview off the live results page until that capture was retired on 25 September 2026. Results come with a per-system breakdown, so you can see exactly which systems answer accurately and which do not.
+A: AITWIRE checks these AI assistants directly with controlled questions: ChatGPT Search, ChatGPT, Claude, Gemini, Perplexity, Grok, Mistral, Muse Spark (Meta), Google AI Overviews, Google AI Mode and Copilot Search. Results come with a per-system breakdown, so you can see exactly which systems answer accurately and which do not.
+
+**Q: Do I have to approve the work my agent does?**
+A: Yes. You, or the approver you name, approve each piece of work, except the kinds of change your auto-approve settings cover. Spending money needs its own separate permission. Each piece moves from proposed to approved to published. When AITWIRE's team manages your agent, the team carries out what you approve.
 
 ## Team
 - **Matt Herbert**, Founder & CEO
