@@ -54,18 +54,6 @@
         "answer": "AITWIRE checks these AI assistants directly with controlled questions: ChatGPT Search, ChatGPT, Claude, Gemini, Perplexity, Grok, Mistral, Muse Spark (Meta), Google AI Overviews, Google AI Mode and Copilot Search. Results come with a per-system breakdown, so you can see exactly which systems answer accurately and which do not.",
         "category": "features",
         "updated_at": "2026-12-10T22:13:34.000Z"
-      },
-      {
-        "question": "What industries does AITWIRE serve?",
-        "answer": "AITWIRE serves customers across a broad range of industries, including SaaS and e-commerce, digital marketing and consultancy, professional services such as legal, consulting, healthcare, and finance, and enterprise brands. Its vendor-neutral measurement approach makes it applicable to any organization that wants to understand and improve how AI systems answer questions about them, from solopreneurs to large enterprises.",
-        "category": "brand",
-        "updated_at": "2026-08-30T10:12:59.000Z"
-      },
-      {
-        "question": "How does AITWIRE address wrong AI answers about my business?",
-        "answer": "AITWIRE recommends corrections and publishes your confirmed facts to the machine-readable authority surfaces it manages. Measured gaps become prioritized recommendations backed by data briefs, and your confirmed facts are published as machine-readable authority surfaces it manages: entity.json, JSON-LD, llms.txt, FAQPage schema, and structured feeds. AITWIRE does not write your prose — every AI-proposed correction is suggest-and-confirm, so nothing goes live without your approval.",
-        "category": "features",
-        "updated_at": "2026-08-26T00:20:01.000Z"
       }
     ],
     "tenant": "aitwire"
@@ -76,10 +64,10 @@
       "aitwire.com"
     ]
   },
-  "issued_at": 1797225672,
+  "issued_at": 1797354432,
   "validity_window": {
-    "not_before": 1797225672,
-    "not_after": 1797312072
+    "not_before": 1797354432,
+    "not_after": 1797440832
   },
   "endpoints": {
     "authority": "https://api.aitwire.com/.well-known/entity.json?tenant=aitwire",
@@ -98,7 +86,7 @@
       "meta": {
         "auto_created": true
       },
-      "updated_at": 1797141622,
+      "updated_at": 1797314421,
       "revoked_at": null
     }
   ],
@@ -597,9 +585,9 @@
   },
   "version_metadata": {
     "schema_version": "aitwire.versioning.v1",
-    "version_counter": 1797141622,
+    "version_counter": 1797314421,
     "version_vector": {
-      "aitwire": 1797141622
+      "aitwire": 1797314421
     },
     "conflict_resolution": {
       "policy_scope": "platform_default",
@@ -614,12 +602,12 @@
   },
   "signal_freshness": {
     "schema_version": "aitwire.signal_freshness.v1",
-    "signal_count": 5,
+    "signal_count": 3,
     "product_count": 0,
     "comparison_count": 0,
     "category_count": 0,
     "newest_signal_at": "2026-12-13T18:57:31.000Z",
-    "oldest_signal_at": "2026-08-26T00:20:01.000Z",
+    "oldest_signal_at": "2026-12-10T22:13:34.000Z",
     "last_coverage_measurement": "2026-12-08 18:05:31",
     "last_coverage_pct": 50,
     "last_coverage_facts_total": 8,
@@ -643,15 +631,15 @@
   ],
   "integrity": {
     "algorithm": "sha256",
-    "content_hash": "535fce36d99cbbe2167e5d2e8aa55978090893cd0af5e010f69b02cbb5aebcf3",
+    "content_hash": "05308d1b4f5d8f9083eb194988fcea240817006f6735a137c4b6d4cc34ce98df",
     "policy_hash": "625c190433af07aadf16c99b4a6f8131f73d653961e27d771a571312624b1f56",
-    "combined_etag": "b62396f633176e2f6edb1f93e67197ebede7508019e833a9450d10e8421d2b0c",
-    "signed_at": 1797225672,
+    "combined_etag": "6098ca3547dcf1b295bf0035b35f912ea4819bef306293baa3db784217fc7f83",
+    "signed_at": 1797354432,
     "signature": {
       "key_id": "key_aitwire_1788145293",
       "algorithm": "HMAC-SHA256",
-      "detached_signature": "f6a0be260801afcc2a6a338605243a77fc31d282b884cb102e4c4c38ebcb97d0",
-      "signed_at": 1797225673,
+      "detached_signature": "9b41c2489de84916a8586f475faacc0cc725216c739030420403f5c868103bf8",
+      "signed_at": 1797354433,
       "valid_from": 1788145293,
       "valid_until": null,
       "required_artifacts": [
