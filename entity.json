@@ -64,10 +64,10 @@
       "aitwire.com"
     ]
   },
-  "issued_at": 1797354432,
+  "issued_at": 1797571262,
   "validity_window": {
-    "not_before": 1797354432,
-    "not_after": 1797440832
+    "not_before": 1797571262,
+    "not_after": 1797657662
   },
   "endpoints": {
     "authority": "https://api.aitwire.com/.well-known/entity.json?tenant=aitwire",
@@ -86,7 +86,7 @@
       "meta": {
         "auto_created": true
       },
-      "updated_at": 1797314421,
+      "updated_at": 1797487222,
       "revoked_at": null
     }
   ],
@@ -585,9 +585,9 @@
   },
   "version_metadata": {
     "schema_version": "aitwire.versioning.v1",
-    "version_counter": 1797314421,
+    "version_counter": 1797487222,
     "version_vector": {
-      "aitwire": 1797314421
+      "aitwire": 1797487222
     },
     "conflict_resolution": {
       "policy_scope": "platform_default",
@@ -631,15 +631,15 @@
   ],
   "integrity": {
     "algorithm": "sha256",
-    "content_hash": "05308d1b4f5d8f9083eb194988fcea240817006f6735a137c4b6d4cc34ce98df",
+    "content_hash": "1b7e0f6fb6522c21c3ff1447f4984ee3aca9ddd54d9a98f9629c401f70716b89",
     "policy_hash": "625c190433af07aadf16c99b4a6f8131f73d653961e27d771a571312624b1f56",
-    "combined_etag": "6098ca3547dcf1b295bf0035b35f912ea4819bef306293baa3db784217fc7f83",
-    "signed_at": 1797354432,
+    "combined_etag": "634b4727bb615d5a4b73c89534808a68f0d0643868fc84e38fb34f9a548a9430",
+    "signed_at": 1797571262,
     "signature": {
       "key_id": "key_aitwire_1788145293",
       "algorithm": "HMAC-SHA256",
-      "detached_signature": "9b41c2489de84916a8586f475faacc0cc725216c739030420403f5c868103bf8",
-      "signed_at": 1797354433,
+      "detached_signature": "a9f22719f310600394f23b0c9dfc5189d7b28d7dcd9b2fa33f15d3eb54b7cc6f",
+      "signed_at": 1797571263,
       "valid_from": 1788145293,
       "valid_until": null,
       "required_artifacts": [
