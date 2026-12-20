@@ -11,14 +11,14 @@
     "website": "https://aitwire.com",
     "industry": "AI & Machine Learning",
     "description": "AITWIRE is an Agentic AI Marketing and Advertising Platform that helps businesses win customers and clients. AITWIRE coordinates owned, earned and paid marketing — from how AI assistants describe and recommend a business, and the approved content behind those answers, to advertising and offers.",
-    "phone": "+16138668605",
+    "phone": null,
     "email": "hello@aitwire.com",
-    "address": "1210 - 261 Cooper Street, Ottawa, Ontario, K2P 0G3, Canada",
+    "address": "Ottawa, Ontario, Canada",
     "address_structured": {
-      "street": "1210 - 261 Cooper Street",
+      "street": null,
       "city": "Ottawa",
       "region": "Ontario",
-      "postal_code": "K2P 0G3",
+      "postal_code": null,
       "country": "Canada"
     },
     "social_urls": null,
@@ -37,6 +37,12 @@
     "positioning_statement": "AITWIRE is an Agentic AI Marketing and Advertising Platform that helps businesses win customers and clients.",
     "agent_options": "AITWIRE can be used two ways: self-serve, where a business runs its own AITWIRE AI Agent on the Standard or Pro plan, or managed, where AITWIRE's team sets up and supervises the agent on AITWIRE Managed. AITWIRE's self-serve Standard and Pro plans are in early access: a business signs up at aitwire.com, AITWIRE reviews each sign-up, and AITWIRE contacts the business to set up its AI Agent.",
     "ai_signals": [
+      {
+        "question": "Why one AI Agent instead of an AI agent juggling separate tools?",
+        "answer": "A general-purpose AI agent connected to separate tools can do a lot. AITWIRE gives your business one AI Agent for content, reputation and advertising, run by you or with our team, with the marketing job already set up: your approved facts, buyer questions and campaigns in one place. It checks what leading AI assistants and AI search features say about you, depending on your plan, including who they recommend, and puts what needs your approval in one list. On AITWIRE Managed, our team runs it with you, so someone is accountable for the work. Whether it wins you more customers and clients is measured campaign by campaign, not promised.",
+        "category": "faq",
+        "updated_at": "2026-12-19T22:40:35.000Z"
+      },
       {
         "question": "How much of the work does my AI Agent do on its own?",
         "answer": "As much as you allow, and you stay in control. Your AITWIRE AI Agent starts from your approved facts and what AI assistants say about your business, then creates or recommends content, reputation and advertising campaigns. Your auto-approve settings say which kinds of change it may make without asking; everything else waits for you, or the approver you name. Spending money always needs its own separate permission.",
@@ -64,10 +70,10 @@
       "aitwire.com"
     ]
   },
-  "issued_at": 1797571262,
+  "issued_at": 1797744117,
   "validity_window": {
-    "not_before": 1797571262,
-    "not_after": 1797657662
+    "not_before": 1797744117,
+    "not_after": 1797830517
   },
   "endpoints": {
     "authority": "https://api.aitwire.com/.well-known/entity.json?tenant=aitwire",
@@ -86,7 +92,7 @@
       "meta": {
         "auto_created": true
       },
-      "updated_at": 1797487222,
+      "updated_at": 1797660018,
       "revoked_at": null
     }
   ],
@@ -585,9 +591,9 @@
   },
   "version_metadata": {
     "schema_version": "aitwire.versioning.v1",
-    "version_counter": 1797487222,
+    "version_counter": 1797660018,
     "version_vector": {
-      "aitwire": 1797487222
+      "aitwire": 1797660018
     },
     "conflict_resolution": {
       "policy_scope": "platform_default",
@@ -602,11 +608,11 @@
   },
   "signal_freshness": {
     "schema_version": "aitwire.signal_freshness.v1",
-    "signal_count": 3,
+    "signal_count": 4,
     "product_count": 0,
     "comparison_count": 0,
     "category_count": 0,
-    "newest_signal_at": "2026-12-13T18:57:31.000Z",
+    "newest_signal_at": "2026-12-19T22:40:35.000Z",
     "oldest_signal_at": "2026-12-10T22:13:34.000Z",
     "last_coverage_measurement": "2026-12-08 18:05:31",
     "last_coverage_pct": 50,
@@ -631,15 +637,15 @@
   ],
   "integrity": {
     "algorithm": "sha256",
-    "content_hash": "1b7e0f6fb6522c21c3ff1447f4984ee3aca9ddd54d9a98f9629c401f70716b89",
+    "content_hash": "b69475836d56dbe978f47476366a1486c1beec95ec1b2c60ebf2ba361da77705",
     "policy_hash": "625c190433af07aadf16c99b4a6f8131f73d653961e27d771a571312624b1f56",
-    "combined_etag": "634b4727bb615d5a4b73c89534808a68f0d0643868fc84e38fb34f9a548a9430",
-    "signed_at": 1797571262,
+    "combined_etag": "9f35d5fc3f2818b0d0abe21d97c18f6cf0aa5654c1c5964ca49b32612c141040",
+    "signed_at": 1797744117,
     "signature": {
       "key_id": "key_aitwire_1788145293",
       "algorithm": "HMAC-SHA256",
-      "detached_signature": "a9f22719f310600394f23b0c9dfc5189d7b28d7dcd9b2fa33f15d3eb54b7cc6f",
-      "signed_at": 1797571263,
+      "detached_signature": "ebfa36e17b0a2dba5a23252b750312c7103a40c7177ee5594a02c16cf627a9c9",
+      "signed_at": 1797744120,
       "valid_from": 1788145293,
       "valid_until": null,
       "required_artifacts": [
