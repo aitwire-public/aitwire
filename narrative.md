@@ -26,7 +26,7 @@ You set the direction and approval rules. Every finding is checked by an AITWIRE
 
 ## What AITWIRE is not
 
-AITWIRE does AI Optimization and the parts of SEO that shape how search engines and AI assistants read your business: structured data, indexing, crawl health, and the pages and facts it recommends you publish. It isn't a classic SEO suite: no keyword research, rank tracking or link building. AITWIRE is not a newswire, press-release distribution or wire service.
+Your AITWIRE AI Agent does AI Optimization and the SEO that shapes how search engines and AI assistants find and read your business: rank tracking from your own Search Console data, crawl health and indexing, structured data, and the content and facts it recommends you publish. We never buy or swap links. AITWIRE is not a newswire, press-release distribution or wire service.
 
 ## About the company
 
